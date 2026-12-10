@@ -16,7 +16,8 @@ from telegram.ext import (
 # ==================================
 
 # PASTE YOUR BOT TOKEN HERE ONLY
-TOKEN = "8889365937:AAGrNjI_2BVVzUoDTRxFcnr-80V5OsAJeNI"
+import os
+TOKEN = os.getenv("TOKEN")
 
 
 # ==================================
